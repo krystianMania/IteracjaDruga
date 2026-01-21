@@ -1,0 +1,2 @@
+wynik odejmowania to 26.77
+wynik dzielenia to -0.8944246737841044
